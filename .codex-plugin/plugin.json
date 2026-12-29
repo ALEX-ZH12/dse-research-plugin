@@ -1,6 +1,6 @@
 {
   "name": "dse-research-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DSE research toolkit: evidence guardrails, deep research, citation checks, figures, review workflows.",
   "skills": "./skills/"
 }
