@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dse-research-plugin",
+  "version": "1.0.0",
+  "description": "Drought-mining-area ecological restoration and salt-tolerant DSE (dark septate endophyte) research toolkit: evidence-boundary guardrails, deep literature research, citation verification, publication figures and panel layout, Bingtuan talent-program proposal review, plus English de-slop and SSCI polish workflows.",
+  "author": {
+    "name": "keyword"
+  },
+  "homepage": "https://github.com/ALEX-ZH12/dse-research-plugin",
+  "repository": "https://github.com/ALEX-ZH12/dse-research-plugin",
+  "keywords": [
+    "research",
+    "academic-writing",
+    "literature-review",
+    "citation-verification",
+    "scientific-figures",
+    "peer-review",
+    "ecology"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/dse-research-suite/SKILL.md"
+    }
+  }
+}
